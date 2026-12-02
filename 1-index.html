@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AzureMall - Fresh Market</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">🏬 AzureMall</div>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#departments">Departments</a>
+      <a href="#deals">Deals</a>
+      <a href="#info">Info</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p class="tag">Fresh today. Probably.</p>
+    <h1>AzureMall Fresh Market</h1>
+    <p>Vegetables, meat, bakery and more. Family-run since last Tuesday.</p>
+    <a class="btn" href="#shop">Start shopping</a>
+  </section>
+
+  <div class="ticker">
+    <div>📢 Tomatoes are on sale, they are also fruit, we are not sorry • Aisle 7 is now Aisle 3 • Please stop squeezing the bread •</div>
+  </div>
+
+  <section>
+    <h2>Departments</h2>
+    <div class="grid" id="departments"></div>
+  </section>
+
+  <section id="shop">
+    <h2>Shop</h2>
+    <div class="filters">
+      <input id="search" placeholder="Search products...">
+      <select id="department"><option value="">All departments</option></select>
+      <select id="sort">
+        <option value="">Default order</option>
+        <option value="price">Cheapest first</option>
+      </select>
+    </div>
+    <p id="count"></p>
+    <p class="cartbar">
+      <span id="cart-total"></span>
+      <button class="add" id="checkout">Checkout</button>
+    </p>
+    <div class="grid" id="products"></div>
+  </section>
+
+  <section id="deals">
+    <h2>Today's Deals</h2>
+    <ul class="deals">
+      <li><b>Veg</b> Buy 2 carrots, get 1 carrot</li>
+      <li><b>Meat</b> Free chicken joke with every kilo</li>
+      <li><b>Bakery</b> Bread so fresh it's still warm from the future</li>
+      <li><b>Dairy</b> Milk that has passed its exam</li>
+    </ul>
+  </section>
+
+  <section id="info">
+    <h2>Visitor Info</h2>
+    <div class="grid">
+      <div class="card"><h3>Hours</h3><p>Open from 8am until the onions make you leave.</p></div>
+      <div class="card"><h3>Parking</h3><p>Free for the first 5 seconds.</p></div>
+      <div class="card"><h3>Delivery</h3><p>We deliver. Eventually.</p></div>
+      <div class="card"><h3>Contact</h3><p>Please talk to a cucumber instead.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>AzureMall is a fake store made for fun. Nothing here is real or for sale.</p>
+    <button id="purple-btn">💜 Do not press this button</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
