@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AzureMall - Fresh Market</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+  <header>
+    <div class="logo">🏬 AzureMall</div>
+    <nav>
+      <a href="#shop" data-i18n="shop">Shop</a>
+      <a href="#departments" data-i18n="departments">Departments</a>
+      <a href="#deals" data-i18n="deals">Deals</a>
+      <a href="#info" data-i18n="info">Info</a>
+      <button id="lang-btn" class="lang">العربية</button>
+    </nav>
+  </header>
+  <div class="catbar">
+    <button class="chip" data-dept="">⭐ <span data-i18n="all2">All</span></button>
+    <span id="catchips"></span>
+    <button class="chip cartchip" id="cartchip">🛒 0</button>
+  </div>
+  </div>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="tag" data-i18n="tag">Fresh today. Probably.</p>
+      <h1 data-i18n="title">AzureMall Fresh Market</h1>
+      <p data-i18n="heroText">Vegetables, meat, bakery, candy, a whole Egyptian corner and a bunch of other stuff. Family-run since last Tuesday.</p>
+      <a class="btn" href="#shop" data-i18n="start">Start shopping</a>
+    </div>
+    <div class="hero-emoji">🍅 🥖 🍬 🧀 🍉 🧺</div>
+  </section>
+
+  <div class="ticker">
+    <div data-i18n="ticker">📢 Tomatoes are on sale, they are also fruit, we are not sorry • Aisle 7 is now Aisle 3 • Please stop squeezing the bread • The fish in Aisle 5 are resting, do not tap the glass • Today only: every smile is free, every bag is 5 EGP • Lost and found: one flip-flop, left foot, very optimistic •</div>
+  </div>
+
+  <section id="about">
+    <h2 data-i18n="aboutTitle">About AzureMall</h2>
+    <p class="sub" data-i18n="about1">AzureMall opened its doors last Tuesday and has been confusing shoppers ever since. We started with one tomato and a dream, and today we proudly stock 200 items, most of which are real words.</p>
+    <p class="sub" data-i18n="about2">Our mission is simple: sell you groceries, tell you jokes, and keep Aisle 7 wherever it feels like being that day. Our staff are friendly, our prices are imaginary, and our cucumbers give excellent advice.</p>
+    <p class="sub" data-i18n="about3">Every product is hand-picked by Hany. Nobody knows who Hany is, but the quality speaks for itself.</p>
+  </section>
+
+  <section>
+    <h2 data-i18n="departments">Departments</h2>
+    <p class="sub" data-i18n="deptsSub">Twenty-one departments, zero exits.</p>
+    <div class="grid depts" id="departments"></div>
+  </section>
+
+  <section id="shop">
+    <h2 data-i18n="shop">Shop</h2>
+    <p class="sub" data-i18n="shopSub">Everything you need, plus 180 things you absolutely do not.</p>
+    <div class="filters">
+      <input id="search" placeholder="Search products...">
+      <select id="department"><option value="">All departments</option></select>
+      <select id="sort">
+        <option value="">Default order</option>
+        <option value="price">Cheapest first</option>
+        <option value="priceDesc">Most expensive first</option>
+      </select>
+    </div>
+    <p id="count"></p>
+    <p class="cartbar">
+      <span id="cart-total"></span>
+      <span class="cartbtns">
+        <button class="add" id="clear" data-i18n="clear">Clear</button>
+        <button class="add" id="checkout" data-i18n="checkout">Checkout</button>
+      </span>
+    </p>
+    <div class="grid" id="products"></div>
+  </section>
+
+  <section id="deals">
+    <h2 data-i18n="dealsTitle">Today's Deals</h2>
+    <p class="sub" data-i18n="dealsSub">Prices so low they are basically rumors.</p>
+    <ul class="deals">
+      <li><b data-i18n="d1h">Veg</b> <span data-i18n="d1">Buy 2 carrots, get 1 carrot</span></li>
+      <li><b data-i18n="d2h">Meat</b> <span data-i18n="d2">Free chicken joke with every kilo</span></li>
+      <li><b data-i18n="d3h">Bakery</b> <span data-i18n="d3">Bread so fresh it's still warm from the future</span></li>
+      <li><b data-i18n="d4h">Dairy</b> <span data-i18n="d4">Milk that has passed its exam</span></li>
+      <li><b data-i18n="d5h">Candy</b> <span data-i18n="d5">Buy 3 lollipops, get a free sugar rush</span></li>
+      <li><b data-i18n="d6h">Egyptian Corner</b> <span data-i18n="d6">Koshary kit, now with extra onions and no refunds</span></li>
+      <li><b data-i18n="d7h">Frozen</b> <span data-i18n="d7">Ice cubes at frozen prices, which is fitting</span></li>
+      <li><b data-i18n="d8h">Electronics</b> <span data-i18n="d8">Every charger works with exactly one phone, and it is never yours</span></li>
+    </ul>
+  </section>
+
+  <section id="info">
+    <h2 data-i18n="infoTitle">Visitor Info</h2>
+    <p class="sub" data-i18n="infoSub">Everything you need to know before you change your mind.</p>
+    <div class="grid">
+      <div class="card"><h3 data-i18n="hours">Hours</h3><p data-i18n="hoursT">Open from 8am until the onions make you leave.</p></div>
+      <div class="card"><h3 data-i18n="parking">Parking</h3><p data-i18n="parkingT">Free for the first 5 seconds.</p></div>
+      <div class="card"><h3 data-i18n="delivery">Delivery</h3><p data-i18n="deliveryT">We deliver. Eventually.</p></div>
+      <div class="card"><h3 data-i18n="contact">Contact</h3><p data-i18n="contactT">Please talk to a cucumber instead.</p></div>
+      <div class="card"><h3 data-i18n="returns">Returns</h3><p data-i18n="returnsT">Full refund if you can prove the tomato started it.</p></div>
+      <div class="card"><h3 data-i18n="loyalty">Loyalty Card</h3><p data-i18n="loyaltyT">Collect 10 points and trade them for one compliment from the cashier.</p></div>
+      <div class="card"><h3 data-i18n="wifi">WiFi</h3><p data-i18n="wifiT">The password is written on a watermelon in Aisle 2. Good luck.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p data-i18n="footer">AzureMall is a fake store made for fun. Nothing here is real or for sale.</p>
+    <p class="sub" data-i18n="footer2">Thank you for shopping with us since last Tuesday. Come back tomorrow, the tomatoes miss you already.</p>
+    <button id="purple-btn">💜 Do not press this button</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
